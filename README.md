@@ -146,10 +146,28 @@ Test configuration:
 
 The output count corresponds to the valid interior pixels of the image:
 
-
-
 (64 − 2) × (64 − 2) = 3,844
 
+
+## Visual Results
+
+The following images demonstrate the Sobel edge detection results obtained using the Python reference implementation and the SystemVerilog RTL design.
+
+### Original Input Image
+
+![Original Input](images/input.jpg)
+
+### Python Reference Output
+
+![Python Sobel Output](images/python_edges.png)
+
+### RTL Simulation Output
+
+![RTL Sobel Output](images/rtl_edges.png)
+
+### Python vs RTL Comparison
+
+![Sobel Comparison](images/sobel_comparison.png)
 
 
 \## FPGA Implementation Results
