@@ -1,0 +1,33 @@
+# Vivado generated directories
+.Xil/
+*.cache/
+*.gen/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# Vivado temporary files
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.dmp
+*.tmp
+
+# Generated hardware files
+*.bit
+*.ltx
+*.dcp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Generated Vivado checkpoints
+*.dcp
+
+# Generated simulation data
+*.wdb

@@ -1,0 +1,22 @@
+PS C:\vlsi_lab\FPGA_IMAGE_ACCELERATOR\python> py prepare_image.py
+Image preprocessing completed!
+Image dimensions: (64, 64)
+Total pixels: 4096
+Pixel data type: uint8
+Grayscale image saved successfully!
+Hexadecimal pixel file generated successfully!
+Total pixels written: 4096
+Python Sobel reference generated successfully!
+Reference pixels: 4096
+
+RTL vs Python Comparison
+------------------------
+Python valid outputs: 3844
+RTL outputs: 3844
+Mismatches: 0
+VERIFICATION PASSED: RTL matches Python reference!
+
+Visualization completed!
+Saved: rtl_edges.png
+Saved: python_edges.png
+Saved: sobel_comparison.png
