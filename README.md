@@ -46,7 +46,9 @@ The design was developed and verified using \*\*Xilinx Vivado 2023.2\*\*, target
 
 \## Architecture
 
+### Top-Level Architecture
 
+![Sobel Accelerator Architecture](images/architecture.png)
 
 The accelerator consists of two main processing components:
 
